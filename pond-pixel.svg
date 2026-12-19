@@ -1,0 +1,222 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 140" width="100%" shape-rendering="crispEdges" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <!-- bebek menghadap kanan -->
+    <g id="duck">
+      <rect x="9" y="0" width="4" height="4" fill="#ffd93b"/>
+      <rect x="13" y="2" width="2" height="2" fill="#ff8c1a"/>
+      <rect x="11" y="1" width="1" height="1" fill="#222"/>
+      <rect x="2" y="4" width="11" height="1" fill="#ffd93b"/>
+      <rect x="0" y="5" width="13" height="3" fill="#ffd93b"/>
+      <rect x="1" y="8" width="11" height="1" fill="#ffd93b"/>
+      <rect x="0" y="3" width="2" height="2" fill="#ffd93b"/>
+      <rect x="3" y="5" width="5" height="2" fill="#f2c200"/>
+      <rect x="-1" y="9" width="17" height="1" fill="#fff" opacity="0.35"/>
+    </g>
+
+    <!-- anak bebek -->
+    <g id="duckling">
+      <rect x="5" y="0" width="3" height="3" fill="#ffe566"/>
+      <rect x="8" y="1" width="2" height="1" fill="#ff8c1a"/>
+      <rect x="6" y="1" width="1" height="1" fill="#222"/>
+      <rect x="0" y="3" width="8" height="2" fill="#ffe566"/>
+      <rect x="1" y="5" width="6" height="1" fill="#ffe566"/>
+      <rect x="0" y="2" width="1" height="1" fill="#ffe566"/>
+      <rect x="-1" y="6" width="11" height="1" fill="#fff" opacity="0.35"/>
+    </g>
+
+    <!-- ikan menghadap kanan -->
+    <g id="fish">
+      <rect x="2" y="1" width="7" height="4" fill="currentColor"/>
+      <rect x="3" y="0" width="5" height="1" fill="currentColor"/>
+      <rect x="3" y="5" width="5" height="1" fill="currentColor"/>
+      <rect x="0" y="0" width="2" height="1" fill="currentColor"/>
+      <rect x="0" y="5" width="2" height="1" fill="currentColor"/>
+      <rect x="1" y="1" width="1" height="4" fill="currentColor"/>
+      <rect x="7" y="2" width="1" height="1" fill="#1c1a3a"/>
+    </g>
+
+    <!-- daun teratai -->
+    <g id="pad">
+      <rect x="2" y="0" width="8" height="1" fill="#3fae5a"/>
+      <rect x="0" y="1" width="12" height="2" fill="#3fae5a"/>
+      <rect x="2" y="3" width="8" height="1" fill="#3fae5a"/>
+      <rect x="6" y="1" width="6" height="1" fill="#2f4a94"/>
+      <rect x="3" y="1" width="3" height="1" fill="#5fd07a"/>
+    </g>
+
+    <!-- bunga teratai -->
+    <g id="lotus">
+      <rect x="3" y="0" width="1" height="1" fill="#ffc2e0"/>
+      <rect x="2" y="1" width="3" height="1" fill="#ffc2e0"/>
+      <rect x="0" y="2" width="2" height="2" fill="#ff8fc7"/>
+      <rect x="5" y="2" width="2" height="2" fill="#ff8fc7"/>
+      <rect x="2" y="2" width="3" height="2" fill="#ff8fc7"/>
+      <rect x="3" y="3" width="1" height="1" fill="#ffd93b"/>
+      <rect x="1" y="4" width="5" height="1" fill="#ff6fb0"/>
+    </g>
+  </defs>
+
+  <!-- langit malam -->
+  <rect width="400" height="12" fill="#15122e"/>
+  <rect y="12" width="400" height="10" fill="#1c1a3a"/>
+  <rect y="22" width="400" height="8" fill="#2a2352"/>
+
+  <!-- air -->
+  <rect y="30" width="400" height="30" fill="#2f4a94"/>
+  <rect y="60" width="400" height="30" fill="#273f7f"/>
+  <rect y="90" width="400" height="50" fill="#1f3369"/>
+
+  <!-- tepi kolam -->
+  <rect y="26" width="400" height="4" fill="#2d6a4f"/>
+  <rect x="12" y="23" width="1" height="3" fill="#3f9b6f"/>
+  <rect x="14" y="24" width="1" height="2" fill="#3f9b6f"/>
+  <rect x="90" y="23" width="1" height="3" fill="#3f9b6f"/>
+  <rect x="150" y="24" width="1" height="2" fill="#3f9b6f"/>
+  <rect x="152" y="23" width="1" height="3" fill="#3f9b6f"/>
+  <rect x="240" y="24" width="1" height="2" fill="#3f9b6f"/>
+  <rect x="318" y="23" width="1" height="3" fill="#3f9b6f"/>
+  <rect x="20" y="16" width="1" height="10" fill="#3f9b6f"/>
+  <rect x="19" y="12" width="3" height="5" fill="#8a5a3c"/>
+  <rect x="372" y="14" width="1" height="12" fill="#3f9b6f"/>
+  <rect x="371" y="10" width="3" height="5" fill="#8a5a3c"/>
+
+  <!-- bulan -->
+  <rect x="354" y="3" width="4" height="1" fill="#fff3b0"/>
+  <rect x="353" y="4" width="6" height="1" fill="#fff3b0"/>
+  <rect x="352" y="5" width="8" height="4" fill="#fff3b0"/>
+  <rect x="353" y="9" width="6" height="1" fill="#fff3b0"/>
+  <rect x="354" y="10" width="4" height="1" fill="#fff3b0"/>
+  <rect x="355" y="6" width="2" height="2" fill="#e6d58a"/>
+  <rect x="357" y="8" width="1" height="1" fill="#e6d58a"/>
+
+  <!-- pantulan bulan -->
+  <rect x="353" y="34" width="10" height="1" fill="#fff3b0" opacity="0.35">
+    <animate attributeName="opacity" values="0.35;0.12;0.35" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="355" y="38" width="6" height="1" fill="#fff3b0" opacity="0.3">
+    <animate attributeName="opacity" values="0.12;0.3;0.12" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="357" y="42" width="3" height="1" fill="#fff3b0" opacity="0.25">
+    <animate attributeName="opacity" values="0.25;0.1;0.25" dur="2.4s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- bintang berkelap-kelip -->
+  <g fill="#ffffff">
+    <rect x="20" y="5" width="1" height="1"><animate attributeName="opacity" values="1;0.15;1" dur="2.2s" repeatCount="indefinite"/></rect>
+    <rect x="48" y="14" width="2" height="2"><animate attributeName="opacity" values="0.2;1;0.2" dur="3s" repeatCount="indefinite"/></rect>
+    <rect x="75" y="3" width="1" height="3"><animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite"/></rect>
+    <rect x="74" y="4" width="3" height="1"><animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite"/></rect>
+    <rect x="105" y="18" width="1" height="1"><animate attributeName="opacity" values="0.3;1;0.3" dur="1.8s" repeatCount="indefinite"/></rect>
+    <rect x="140" y="8" width="2" height="2"><animate attributeName="opacity" values="1;0.2;1" dur="3.4s" repeatCount="indefinite"/></rect>
+    <rect x="170" y="16" width="1" height="1"><animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/></rect>
+    <rect x="200" y="4" width="1" height="3"><animate attributeName="opacity" values="1;0.3;1" dur="2.8s" repeatCount="indefinite"/></rect>
+    <rect x="199" y="5" width="3" height="1"><animate attributeName="opacity" values="1;0.3;1" dur="2.8s" repeatCount="indefinite"/></rect>
+    <rect x="232" y="12" width="1" height="1"><animate attributeName="opacity" values="0.4;1;0.4" dur="1.6s" repeatCount="indefinite"/></rect>
+    <rect x="262" y="6" width="2" height="2"><animate attributeName="opacity" values="1;0.2;1" dur="3.2s" repeatCount="indefinite"/></rect>
+    <rect x="290" y="18" width="1" height="1"><animate attributeName="opacity" values="0.2;1;0.2" dur="2.4s" repeatCount="indefinite"/></rect>
+    <rect x="320" y="8" width="1" height="1"><animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/></rect>
+    <rect x="338" y="16" width="2" height="2"><animate attributeName="opacity" values="0.3;1;0.3" dur="3s" repeatCount="indefinite"/></rect>
+  </g>
+
+  <!-- bintang jatuh -->
+  <g transform="translate(300 3)">
+    <g opacity="0">
+      <animate attributeName="opacity" values="0;1;0;0" keyTimes="0;0.03;0.12;1" dur="9s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;-70 20;-70 20" keyTimes="0;0.12;1" dur="9s" repeatCount="indefinite"/>
+      <rect x="0" y="0" width="2" height="1" fill="#ffffff"/>
+      <rect x="2" y="-1" width="2" height="1" fill="#ffffff" opacity="0.6"/>
+      <rect x="4" y="-2" width="2" height="1" fill="#ffffff" opacity="0.3"/>
+    </g>
+  </g>
+
+  <!-- kilau air -->
+  <g fill="#ffffff">
+    <rect x="60" y="70" width="5" height="1" opacity="0.2"><animate attributeName="opacity" values="0.1;0.35;0.1" dur="3.5s" repeatCount="indefinite"/></rect>
+    <rect x="210" y="78" width="6" height="1" opacity="0.2"><animate attributeName="opacity" values="0.35;0.1;0.35" dur="4s" repeatCount="indefinite"/></rect>
+    <rect x="330" y="66" width="5" height="1" opacity="0.2"><animate attributeName="opacity" values="0.1;0.35;0.1" dur="3s" repeatCount="indefinite"/></rect>
+    <rect x="120" y="96" width="4" height="1" opacity="0.15"><animate attributeName="opacity" values="0.3;0.08;0.3" dur="4.5s" repeatCount="indefinite"/></rect>
+    <rect x="270" y="104" width="6" height="1" opacity="0.15"><animate attributeName="opacity" values="0.08;0.3;0.08" dur="3.8s" repeatCount="indefinite"/></rect>
+  </g>
+
+  <!-- ikan -->
+  <g style="color:#ff8a5c" transform="translate(-20 96)">
+    <animateTransform attributeName="transform" type="translate" values="-20 96;420 96" dur="19s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 2;0 0;0 -2" calcMode="discrete" dur="2s" repeatCount="indefinite"/>
+      <use href="#fish"/>
+    </g>
+  </g>
+
+  <g style="color:#ff7eb6" transform="translate(420 116)">
+    <animateTransform attributeName="transform" type="translate" values="420 116;-20 116" dur="24s" repeatCount="indefinite"/>
+    <g transform="scale(-1 1)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -2;0 0;0 2" calcMode="discrete" dur="2.4s" repeatCount="indefinite"/>
+        <use href="#fish"/>
+      </g>
+    </g>
+  </g>
+
+  <g style="color:#ffd1e8" transform="translate(-20 84)">
+    <animateTransform attributeName="transform" type="translate" values="-20 84;420 84" dur="28s" begin="-8s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 1;0 0;0 -1" calcMode="discrete" dur="1.8s" repeatCount="indefinite"/>
+      <use href="#fish"/>
+    </g>
+  </g>
+
+  <!-- gelembung naik -->
+  <g fill="#ffffff">
+    <rect x="40" y="136" width="2" height="2" opacity="0.6"><animate attributeName="y" values="136;36" dur="7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0" dur="7s" repeatCount="indefinite"/></rect>
+    <rect x="95" y="136" width="1" height="1" opacity="0.6"><animate attributeName="y" values="136;36" dur="6s" begin="-2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0" dur="6s" begin="-2s" repeatCount="indefinite"/></rect>
+    <rect x="160" y="136" width="2" height="2" opacity="0.6"><animate attributeName="y" values="136;36" dur="8s" begin="-5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0" dur="8s" begin="-5s" repeatCount="indefinite"/></rect>
+    <rect x="230" y="136" width="1" height="1" opacity="0.6"><animate attributeName="y" values="136;36" dur="6.5s" begin="-3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0" dur="6.5s" begin="-3s" repeatCount="indefinite"/></rect>
+    <rect x="280" y="136" width="2" height="2" opacity="0.6"><animate attributeName="y" values="136;36" dur="9s" begin="-6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0" dur="9s" begin="-6s" repeatCount="indefinite"/></rect>
+    <rect x="340" y="136" width="1" height="1" opacity="0.6"><animate attributeName="y" values="136;36" dur="7.5s" begin="-1s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.6;0" dur="7.5s" begin="-1s" repeatCount="indefinite"/></rect>
+  </g>
+
+  <!-- teratai -->
+  <g transform="translate(36 38)">
+    <animateTransform attributeName="transform" type="translate" values="36 38;36 39" calcMode="discrete" dur="2.4s" repeatCount="indefinite"/>
+    <use href="#pad"/>
+    <g transform="translate(3 -4)"><use href="#lotus"/></g>
+  </g>
+  <g transform="translate(172 46)">
+    <animateTransform attributeName="transform" type="translate" values="172 46;172 47" calcMode="discrete" dur="3s" repeatCount="indefinite"/>
+    <use href="#pad"/>
+  </g>
+  <g transform="translate(292 36)">
+    <animateTransform attributeName="transform" type="translate" values="292 36;292 37" calcMode="discrete" dur="2.8s" repeatCount="indefinite"/>
+    <use href="#pad"/>
+    <g transform="translate(3 -4)"><use href="#lotus"/></g>
+  </g>
+
+  <!-- bebek 1 ke kanan -->
+  <g transform="translate(-20 46)">
+    <animateTransform attributeName="transform" type="translate" values="-20 46;420 46" dur="26s" begin="-4s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 1" calcMode="discrete" dur="1.2s" repeatCount="indefinite"/>
+      <use href="#duck"/>
+    </g>
+  </g>
+
+  <!-- anak bebek mengikuti -->
+  <g transform="translate(-20 56)">
+    <animateTransform attributeName="transform" type="translate" values="-20 56;420 56" dur="26s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 1" calcMode="discrete" dur="0.9s" repeatCount="indefinite"/>
+      <use href="#duckling"/>
+    </g>
+  </g>
+
+  <!-- bebek 2 ke kiri -->
+  <g transform="translate(420 66)">
+    <animateTransform attributeName="transform" type="translate" values="420 66;-20 66" dur="32s" begin="-12s" repeatCount="indefinite"/>
+    <g transform="scale(-1 1)">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 1" calcMode="discrete" dur="1.4s" repeatCount="indefinite"/>
+        <use href="#duck"/>
+      </g>
+    </g>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo1OTEwOGJiOC1mNTUxLTRlNTAtOWJiOC04OTdjYTE0NjJjYzgAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaEn5WoicOoF3sEy9bQM/k04AAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDozZDg2ODU2Zi1jZWEwLTQyZjAtYmJkMS1jZjZkOTMyOTBkMjBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo/tpJcW6sLn2CgIQzIYZjRAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggl5nzgVHaiZbxNog/SkQ/JfPHi2lNlxbDKVLUUhL05QakZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaAosnC57M2j+OGuG7QxmY8YAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIJwIhWGb0IXIiOzLUxBKwpwSwmeTu8xMvpua+aTmhBETZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GTMbZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjU5MTA4YmI4LWY1NTEtNGU1MC05YmI4LTg5N2NhMTQ2MmNjOC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmRjNWNjODUxLTcxOTEtNDZmYS05MWJhLThmNmMyMTJlOGYxZnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCCXmfOBUdqJlvE2iD9KRD8l88eLaU2XFsMpUtRSEvTlBqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggMdu/Ee/GzPdXdYzTmxjIanlvwqirk+Q4LQTeD9E71TqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggA5L7PUALzSkCX2HPu3qfH+IjfcXXRz15bBJUhO2/4JB0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQIXhqnPLlehmd8Yu+iupNlkq1EShTdm5uq5GrMFhsZKT/daMGC1mPNMO3xAv/RgMphNQWQz7jM/bwqBYAC6J/kc=</c2pa:manifest></metadata></svg>
